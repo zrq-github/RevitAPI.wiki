@@ -168,6 +168,7 @@ familyinstance.GetReferences(FamilyInstanceReferenceType.CenterLeftRight).FirstO
 尽量不要通过GetReferenceByName的方式去找，name并不是区分Reference的标示，FamilyInstanceReferenceType是最保险的：
 
 ```C#
+
 //
 // Summary:
 //     Corresponds to the possible values of parameter "Is Reference" of reference planes
@@ -270,7 +271,7 @@ public enum FamilyInstanceReferenceType
 当我们调用函数的所给的参数的意义
 
 ```c#
-public IList<Reference> GetReferences(FamilyInstanceReferenceType referenceType);
+IList<Reference> GetReferences(FamilyInstanceReferenceType referenceType);
 ```
 
 ### 来源-族的参照平面

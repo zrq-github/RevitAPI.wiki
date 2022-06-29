@@ -46,8 +46,6 @@ temInterPt1 : 无交点值
 1. 1e+6过大, 调整成1e+3可出结果.
 2. 将 100000033.304265559  变成 100000033 也可以出结果
 
-
-
 ## 焦点不在几何视图上，功能运行错误
 
 在最开始开发的时候，很多人都是使用的一下代码获取的视图
@@ -57,6 +55,3 @@ Autodesk.Revit.DB.View view = commandData.Application.ActiveUIDocument.ActiveVie
 ```
 
 正入提示的一样，获取的当前激活的视图，由于revit内部的原因，项目浏览器也能被激活，也是ActiveView，就会造成这样的问题。
-
-
-

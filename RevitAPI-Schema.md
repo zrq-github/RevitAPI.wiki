@@ -27,15 +27,8 @@ public SchemaBuilder SetVendorId(string vendorId);
 public SchemaBuilder SetWriteAccessLevel(AccessLevel writeAccessLevel);
 ```
 
-
-
 ## 如何比较
 
 在 revit 中，每个 Schema 都有一个唯一的ID。
 
 如果 **ID相同** 但是 **SchemaBuilder** 内的信息不一致，就会被revit判断为不同的扩展数据结构。可能会造成数据消失。
-
-
-
-## 坑
-

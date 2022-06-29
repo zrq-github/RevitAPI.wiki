@@ -4,15 +4,9 @@
 
 关键词：SharedParameter 共享参数
 
-
-
 **SharedParameterElement**：是共享参数元素
 
-
-
 ## 如何全局查找共享参数
-
-
 
 ```c#
  [Transaction( TransactionMode.ReadOnly )]
@@ -54,6 +48,3 @@
     }
   }
 ```
-
-
-
