@@ -4,15 +4,11 @@
 
 关键词：ViewShcedule
 
-
-
 **ViewSchedule**：Revit中的明细表对象
 
 **ScheduleField**：明细表中的字段属性
 
 **ScheduleDefinition**：明细表中主要的信息都封装在这个类中
-
-
 
 ## Schedule Parameters and Shared Parameter GUID
 
@@ -24,16 +20,12 @@
 - Field.ParameterId > 0 : SharedParameter
 - Field.ParameterId = -1 : miscellaneous (calculated value, percentage)
 
-
-
 **Shared Parameter:**
 
 ```c#
   SharedParameterElement shElem = doc.GetElement(
     Field.ParameterId) as SharedParameterElement;
 ```
-
-
 
 **Built-in Parameter:**
 
@@ -43,8 +35,6 @@ You need an element (Elem) to get access to a BuiltInParameter, so you need to h
   Parameter par = Elem.get_Parameter(
     (BuiltInParameter) Field.ParameterId.IntegerValue );
 ```
-
-
 
 ## 一些在开发上的问题
 

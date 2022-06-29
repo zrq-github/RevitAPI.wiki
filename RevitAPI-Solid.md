@@ -6,11 +6,9 @@
 
 Solid是Revit的实体类
 
-
-
 ## RevitAPI提供
 
-###  SolidUtils
+## SolidUtils
 
 ```C#
 namespace Autodesk.Revit.DB
@@ -27,8 +25,6 @@ namespace Autodesk.Revit.DB
 
 内置了一些方法
 
-
-
 ## 问题快速定位
 
 - Solid如何进行偏移
@@ -36,11 +32,3 @@ namespace Autodesk.Revit.DB
   ```c#
   Autodesk.Revit.DB.SolidUtils.CreateTransformed(Solid solid, Transform transform);
   ```
-
--  
-
--  
-
--  
-
-- 
