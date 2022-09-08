@@ -55,3 +55,7 @@ Autodesk.Revit.DB.View view = commandData.Application.ActiveUIDocument.ActiveVie
 ```
 
 正入提示的一样，获取的当前激活的视图，由于revit内部的原因，项目浏览器也能被激活，也是ActiveView，就会造成这样的问题。
+
+## 倾斜的管道, 不倾斜的隔热层
+
+管道和隔热层都是线性构件. 如果管道是倾斜的, 隔热层肯定也是倾斜的. 但是直接从隔热层里面拿Line确实一根水平线, 匪夷所思.
